@@ -1,0 +1,12 @@
+{
+  "name": "Loja — E-commerce Template",
+  "short_name": "Loja",
+  "description": "Storefront e-commerce template (Laravel + Blade + Alpine + Tailwind).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#465fff",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
